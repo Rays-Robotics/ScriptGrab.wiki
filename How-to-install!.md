@@ -1,101 +1,43 @@
-# ScriptGrab
+# ScriptGrab Installation Guide
 
-**ScriptGrab** is a lightweight and powerful script manager designed to make downloading, managing, and running shell scripts a breeze. With ScriptGrab, you can quickly grab scripts from trusted sources, make them executable, and even uninstall them—all from a single command-line interface.
-
----
-
-## Features
-
-- **Script Management**: Download and execute scripts effortlessly.
-- **Uninstall Functionality**: Remove scripts you no longer need with a simple command.
-- **Expandable**: Add your own scripts to the repository for inclusion in future updates.
-- **Community Contribution**: Easily contribute your scripts to the project by adding them to the `sh` folder.
+**ScriptGrab** is a lightweight and powerful script manager designed to simplify the process of downloading, managing, and running shell scripts. This guide will walk you through the installation process for **ScriptGrab v2.1**.
 
 ---
 
-## Getting Started
+## Installation Steps
 
-### Installation
+1. **Download the Installer**
 
-To install ScriptGrab, run the following command in your terminal:
+   Open your terminal and run the following command:
 
-```bash
-wget https://github.com/Rays-Robotics/ScriptGrab/raw/refs/heads/main/install-scriptgrab.sh -O install-scriptgrab.sh
-chmod +x install-scriptgrab.sh
-./install-scriptgrab.sh
-```
-
-### Usage
-
-Run the `scriptgrab` command to start managing your shell scripts:
-
-```bash
-scriptgrab
-```
-
-#### Commands
-
-- **`help`**: Display usage instructions.
-- **`list`**: Show available scripts.  
-  *Note: To add your own script, see the [Contributing](#contributing) section.*
-- **`<script>`**: Download and make the specified script executable.
-- **`rm <script>`**: Uninstall (remove) the specified script.
-
----
-
-## Example
-
-1. **List Available Scripts**:
    ```bash
-   scriptgrab list
-   ```
-   Output:
-   ```
-   Available scripts:
-     - brave-install
-
-   Want to add your own script? See the GitHub repository!
-   Add your .sh script to the 'sh' folder, and it will be included in the next version.
+   wget https://github.com/Rays-Robotics/ScriptGrab/raw/refs/heads/main/install-scriptgrab.sh -O install-scriptgrab.sh
    ```
 
-2. **Install Brave Browser Installer**:
+2. **Make the Installer Executable**
+
+   Set the executable permission for the downloaded script:
+
    ```bash
-   scriptgrab brave-install
-   ```
-   Output:
-   ```
-   Downloading and making brave-install executable...
-   brave-install has been downloaded and made executable.
-   To use it, run: brave-install
+   chmod +x install-scriptgrab.sh
    ```
 
-3. **Uninstall a Script**:
+3. **Run the Installer**
+
+   Execute the installation script:
+
    ```bash
-   scriptgrab rm brave-install
+   ./install-scriptgrab.sh
    ```
-   Output:
-   ```
-   Are you sure you want to uninstall 'brave-install'? (y/n): y
-   'brave-install' has been removed.
+
+4. **Update Your Environment**
+
+   After installation, either restart your terminal or run the following command to update your `PATH`:
+
+   ```bash
+   source ~/.bashrc
    ```
 
 ---
 
-## Contributing
-
-We welcome contributions from the community! To add your script to ScriptGrab:
-
-1. Fork the repository.
-2. Add your `.sh` script to the `sh` folder.
-3. Submit a pull request with a brief description of your script.
-
-Your script will be reviewed and included in the next version of ScriptGrab.
-
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE). See the LICENSE file for details.
-
----
-
+That's it! You have now installed **ScriptGrab v2.1**. Enjoy managing your shell scripts with ease.
