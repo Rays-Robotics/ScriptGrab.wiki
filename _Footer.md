@@ -1,1 +1,1 @@
-">_ **# ### ## # ### ## Welcome to the ScriptGrab wiki!** >_"
+">_ **Welcome to the ScriptGrab wiki!** >_"
